@@ -86,6 +86,7 @@ If you're building **SaaS**, generic directory lists waste your time on the wron
 - **[ToolSalad](https://toolsalad.com)** · DR 35 · dofollow · free
 - **[Hive Index](https://thehiveindex.com)** · DA 31 · dofollow · free
 - **[GrowthJunkie](https://growthjunkie.com)** · DR 25 · dofollow · free
+- **[UsefulShelf](https://usefulshelf.co)** · conditional dofollow · free + paid tier — Reviewed directory of useful apps, AI tools, and websites; dofollow review-page link with verified badge or $9 one-time Featured.
 
 ## Software Review Sites
 
