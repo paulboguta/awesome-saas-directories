@@ -27,6 +27,7 @@ If you're building **SaaS**, generic directory lists waste your time on the wron
 *Platforms built around launches — communities of early adopters who check daily/weekly for new products.*
 
 - **[Product Hunt](https://www.producthunt.com)** · DR 91 · dofollow · free — Schedule launch day.
+- **[Tool Index](https://toolindex.net)** · DR 71 · dofollow · free + paid tier — Free tier requires a link back.
 - **[BetaList](https://betalist.com)** · DR 67 · dofollow · free + paid tier — Pre-launch or recently-launched only.
 - **[Peerlist Launchpad](https://peerlist.io)** · DR 64 · nofollow · free — Weekly launchpad (Wed-Sun).
 - **[TinyLaunch](https://www.tinylaunch.com)** · DR 55 · conditional dofollow · free + paid tier — Competitor.
